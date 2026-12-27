@@ -5,7 +5,6 @@ venv/
 env/
 
 # Archivos compilados de Python
-_pycache__/
 *.py[cod]
 
 # Configuración local
